@@ -2,8 +2,8 @@ name: Notification Bot
 
 on:
   schedule:
-    # 24시간 내내 10분마다 실행 (0분, 10분, 20분, 30분, 40분, 50분)
-    - cron: '*/10 * * * *'
+    # 매시 3분, 15분, 27분, 39분, 51분 실행 (12분 간격 + 정각 혼잡 회피)
+    - cron: '3,15,27,39,51 * * * *'
   workflow_dispatch:
 
 permissions:
@@ -55,12 +55,13 @@ jobs:
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           KONE_AUTH_JSON: ${{ secrets.KONE_AUTH_JSON }}
-        run: python bot.py
+        run: python task.py
 
       - name: 수집 기록(seen_posts, pending_comments) 저장소에 자동 업데이트
         run: |
-          git config --local user.email "41898282+github-actions[bot]@https://github.com"
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add seen_posts.txt pending_comments.json
           git diff --staged --quiet || git commit -m "chore: update seen posts and pending comments"
+          git pull --rebase
           git push
