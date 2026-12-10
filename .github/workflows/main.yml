@@ -1,0 +1,66 @@
+name: Notification Bot
+
+on:
+  schedule:
+    # 24시간 내내 10분마다 실행 (0분, 10분, 20분, 30분, 40분, 50분)
+    - cron: '*/10 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  run-bot:
+    runs-on: ubuntu-latest
+    steps:
+      - name: 저장소 코드 불러오기
+        uses: actions/checkout@v5
+
+      - name: Python 환경 설정
+        uses: actions/setup-python@v6
+        with:
+          python-version: '3.11'
+
+      - name: pip 패키지 캐싱
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/pip
+          key: ${{ runner.os }}-pip-playwright-requests
+          restore-keys: |
+            ${{ runner.os }}-pip-
+
+      - name: 필수 Python 패키지 설치
+        run: pip install --quiet requests playwright
+
+      - name: Playwright 버전 확인
+        id: playwright-version
+        run: echo "version=$(python -c 'import importlib.metadata; print(importlib.metadata.version("playwright"))')" >> $GITHUB_OUTPUT
+
+      - name: Playwright 브라우저(Chromium) 캐싱
+        id: playwright-cache
+        uses: actions/cache@v5
+        with:
+          path: ~/.cache/ms-playwright
+          key: ${{ runner.os }}-playwright-${{ steps.playwright-version.outputs.version }}-v2
+
+      - name: Chromium 브라우저 설치 (캐시 미스 시)
+        if: steps.playwright-cache.outputs.cache-hit != 'true'
+        run: playwright install --with-deps chromium
+
+      - name: Chromium OS 의존성 패키지 설치 (캐시 히트 시)
+        if: steps.playwright-cache.outputs.cache-hit == 'true'
+        run: playwright install-deps chromium
+
+      - name: 봇 실행
+        env:
+          DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
+          KONE_AUTH_JSON: ${{ secrets.KONE_AUTH_JSON }}
+        run: python bot.py
+
+      - name: 수집 기록(seen_posts, pending_comments) 저장소에 자동 업데이트
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@https://github.com"
+          git config --local user.name "github-actions[bot]"
+          git add seen_posts.txt pending_comments.json
+          git diff --staged --quiet || git commit -m "chore: update seen posts and pending comments"
+          git push
