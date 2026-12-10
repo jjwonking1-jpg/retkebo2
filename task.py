@@ -215,7 +215,7 @@ def extract_post_and_comments(page):
     """성공 여부(bool), 포맷된 텍스트, 디스코드용 본문을 함께 반환"""
     raw_text = page.evaluate("""() => {
         const clone = document.body.cloneNode(true);
-        clone.querySelectorAll('nav, aside, header, footer, script, style').forEach(el => el.remove());
+        clone.querySelectorAll('nav, aside, body > header, footer, script, style').forEach(el => el.remove());
         const target = clone.querySelector('article') || clone.querySelector('main') || clone;
         return target.innerText.trim();
     }""")
