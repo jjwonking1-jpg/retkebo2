@@ -238,6 +238,8 @@ def extract_post_and_comments(page):
         return False, "", ""
 
     formatted_text = raw_text
+    formatted_text = re.sub(r'^.*?서브\s*정보\s*(?:구독\s*중|구독하기|Subscribe|Subscribed)\s*', '', formatted_text)
+    formatted_text = re.sub(r'\s*(?:공지|일반|타임어택|정보|질문|레트로|유틸등\s*기타자료|게임추천\s*및\s*후기)\s*조회\s*\d+\s*·?\s*추천\s*\d+\s*', '\n\n', formatted_text)
     formatted_text = re.sub(r'\s*(저장\s*모든 이미지 다운로드|저장)\s*', r'\n\n────────────────────\n💬 ', formatted_text)
     formatted_text = re.sub(r'(댓글\s*\d+개)\s*(오래된순|최신순)?\s*(댓글 쓰기)?\s*', r'\1\n\n', formatted_text)
     formatted_text = re.sub(r'\s*답글\s*답글 접기\s*', r'\n', formatted_text)
