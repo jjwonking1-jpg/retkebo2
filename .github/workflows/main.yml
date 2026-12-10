@@ -1,9 +1,9 @@
 name: Notification Bot
 
 on:
-  schedule:
+#  schedule:
     # 매시 3분, 15분, 27분, 39분, 51분 실행 (12분 간격 + 정각 혼잡 회피)
-    - cron: '3,15,27,39,51 * * * *'
+ #   - cron: '3,15,27,39,51 * * * *'
   workflow_dispatch:
 
 permissions:
