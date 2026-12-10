@@ -217,8 +217,23 @@ def extract_post_and_comments(page):
         const clone = document.body.cloneNode(true);
         clone.querySelectorAll('nav, aside, body > header, footer, script, style').forEach(el => el.remove());
         const target = clone.querySelector('article') || clone.querySelector('main') || clone;
+
+        target.querySelectorAll('a[href]').forEach(a => {
+            const href = a.href;
+            const rawHref = a.getAttribute('href') || '';
+            const text = (a.innerText || '').trim();
+
+            const isSystemLink = ['/u/', '/s/', '/account/', '/stickers', '/login', '/signup'].some(path => rawHref.startsWith(path));
+            if (isSystemLink || rawHref.startsWith('#') || rawHref.startsWith('javascript:')) return;
+
+            if (href && href.startsWith('http') && !text.includes(href)) {
+                a.innerText = text ? `${text} (${href})` : href;
+            }
+        });
+
         return target.innerText.trim();
     }""")
+
 
     cf_block_keywords = [
         "보안 확인", "ray id:", "enable javascript and cookies",
