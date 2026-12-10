@@ -61,6 +61,8 @@ jobs:
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
+          [ -f seen_posts.txt ] || touch seen_posts.txt
+          [ -f pending_comments.json ] || echo "[]" > pending_comments.json
           git add seen_posts.txt pending_comments.json
           git diff --staged --quiet || git commit -m "chore: update seen posts and pending comments"
           git pull --rebase
