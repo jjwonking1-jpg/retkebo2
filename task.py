@@ -137,7 +137,11 @@ def get_browser_context(playwright):
     storage_state = None
     if KONE_AUTH_JSON.strip():
         try:
-            storage_state = json.loads(KONE_AUTH_JSON)
+            raw_auth = KONE_AUTH_JSON.strip()
+            if not raw_auth.startswith("{"):
+                import base64
+                raw_auth = base64.b64decode(raw_auth).decode("utf-8")
+            storage_state = json.loads(raw_auth)
             print("🔑 로그인 세션(KONE_AUTH_JSON)이 성공적으로 적용되었습니다.")
         except Exception as e:
             print(f"⚠️ 로그인 세션 파싱 오류 (비로그인으로 진행): {e}")
