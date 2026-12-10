@@ -242,3 +242,161 @@ def extract_post_and_comments(page):
 
     discord_body = f"**📄 [본문 및 댓글]**\n```\n{formatted_text}\n```"
     return True, formatted_text, discord_body
+def run_bot():
+    pending_comments = load_pending_comments()
+    now = time.time()
+
+    with sync_playwright() as p:
+        browser, context = get_browser_context(p)
+        page = context.new_page()
+
+        try:
+            # 1. 예약 시간(30분 간격)이 경과한 댓글 재수집 처리 (최대 3회 반복)
+            ready_items = [item for item in pending_comments if now >= item[0]]
+            remaining_items = [item for item in pending_comments if now < item[0]]
+
+            for item in ready_items:
+                if len(item) >= 5:
+                    scheduled_time, post_url, title, prev_text, check_count = item[:5]
+                else:
+                    scheduled_time, post_url, title, prev_text = item[:4]
+                    check_count = 1
+
+                try:
+                    print(f"💬 [예약 경과 {check_count}/{MAX_COMMENT_CHECKS}회차] 본문 및 댓글 재확인 시작: {title}")
+                    page.goto(post_url, wait_until="domcontentloaded", timeout=30000)
+                    wait_for_cloudflare_pass(page, max_wait_sec=25)
+                    page.wait_for_timeout(1500)
+
+                    expand_all_comments(page)
+                    success, current_text, discord_body = extract_post_and_comments(page)
+
+                    if not success:
+                        print(f"🛡️ Cloudflare 보안 대기로 {check_count}회차 수집 보류 (다음 실행 시 재시도): {title}")
+                        remaining_items.append([scheduled_time, post_url, title, prev_text, check_count])
+                        continue
+
+                    if SKIP_IF_NO_COMMENTS and current_text == prev_text:
+                        print(f"⏭️ 변동 사항 없음 (새 댓글 없음) - {check_count}회차 알림 생략: {title}")
+                    else:
+                        send_discord_message(
+                            f"💬 [업데이트 {check_count}/{MAX_COMMENT_CHECKS}차] 본문 및 댓글: {title}",
+                            post_url,
+                            discord_body,
+                            3066993
+                        )
+
+                    # 설정된 최대 횟수(3회) 미만이면 30분 뒤 다음 재확인 예약 추가
+                    if check_count < MAX_COMMENT_CHECKS:
+                        remaining_items.append([
+                            time.time() + COMMENT_DELAY,
+                            post_url,
+                            title,
+                            current_text,
+                            check_count + 1
+                        ])
+                except Exception as e:
+                    print(f"❌ 재수집 중 오류 ({title}): {e}")
+                    remaining_items.append([scheduled_time, post_url, title, prev_text, check_count])
+
+            save_pending_comments(remaining_items)
+            pending_comments = remaining_items
+
+            # 2. 게시판 새 글 확인 및 로그인 세션 만료 여부 점검
+            page.goto(TARGET_URL, wait_until="domcontentloaded", timeout=30000)
+            if not wait_for_cloudflare_pass(page, max_wait_sec=25):
+                print("🛡️ 게시판 메인 진입 시 Cloudflare 보안 확인을 통과하지 못해 이번 실행을 종료합니다.")
+                return
+            page.wait_for_timeout(1500)
+
+            check_and_notify_login_expired(page)
+
+            all_links = page.evaluate("""() => {
+                return Array.from(document.querySelectorAll('a')).map(a => ({
+                    href: a.getAttribute('href') || '',
+                    text: a.innerText.trim()
+                }));
+            }""")
+
+            current_posts = []
+            seen_in_page = set()
+
+            for item in all_links:
+                href = item["href"]
+                text = item["text"]
+
+                if not (href.startswith("/s/retrogame/") or href.startswith("https://kone.gg")):
+                    continue
+                if any(x in href.lower() for x in ["/write", "/log", "/u/", "?", "/stickers", "/subs", "/login", "/signup"]):
+                    continue
+                if len(text) < 2 or text.isdigit():
+                    continue
+                if text in ["지원 센터", "저장된 게시글", "내 프로필", "구독 관리", "Support", "Saved"]:
+                    continue
+
+                clean_path = href.split("?")[0].rstrip("/")
+                post_id = clean_path.split("/")[-1]
+
+                if not post_id or post_id in ["retrogame", "all", "articles"]:
+                    continue
+
+                if post_id not in seen_in_page:
+                    seen_in_page.add(post_id)
+                    clean_title = extract_clean_title(text)
+                    current_posts.append((post_id, href, clean_title))
+
+            if not current_posts:
+                print(f"⚠️ 게시글을 찾지 못했습니다. (현재 제목: {page.title()})")
+                return
+
+            seen_posts = get_seen_posts()
+
+            if not seen_posts:
+                all_ids = [post_id for post_id, _, _ in current_posts]
+                save_seen_posts(all_ids)
+                print(f"✅ 최초 기준점 세팅 완료: 현재 글({len(all_ids)}개)을 저장했습니다.")
+                return
+
+            new_posts = [
+                (post_id, href, title)
+                for post_id, href, title in reversed(current_posts)
+                if post_id not in seen_posts
+            ]
+
+            if new_posts:
+                for post_id, href, title in new_posts:
+                    print(f"🆕 새 글 발견: {title}")
+                    post_url = "https://kone.gg" + href if href.startswith("/") else href
+                    page.goto(post_url, wait_until="domcontentloaded", timeout=30000)
+
+                    passed = wait_for_cloudflare_pass(page, max_wait_sec=25)
+                    if not passed:
+                        page.wait_for_timeout(3000)
+                    else:
+                        page.wait_for_timeout(1500)
+
+                    expand_all_comments(page)
+                    success, current_text, discord_body = extract_post_and_comments(page)
+
+                    if not success:
+                        print(f"🛡️ Cloudflare 보안 대기로 신규 글 수집 보류 (다음 실행 시 재시도): {title}")
+                        continue
+
+                    send_discord_message(f"📌 신규 게시글: {title}", post_url, discord_body, 5814783)
+
+                    # 1회차 재확인 예약 등록 (check_count = 1)
+                    pending_comments.append([time.time() + COMMENT_DELAY, post_url, title, current_text, 1])
+                    save_pending_comments(pending_comments)
+
+                    seen_posts.append(post_id)
+                    save_seen_posts(seen_posts)
+            else:
+                print("💤 새 글 없음")
+
+        finally:
+            context.close()
+            browser.close()
+
+if __name__ == "__main__":
+    print("🚀 GitHub Actions 서버용 Kone.gg 알림 봇 1회 실행 시작")
+    run_bot()
