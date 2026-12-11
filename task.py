@@ -219,21 +219,20 @@ def extract_post_and_comments(page):
         const target = clone.querySelector('article') || clone.querySelector('main') || clone;
 
         target.querySelectorAll('a[href]').forEach(a => {
-            const href = a.href;
-            const rawHref = a.getAttribute('href') || '';
+            const href = a.href || '';
             const text = (a.innerText || '').trim();
 
-            const isSystemLink = ['/u/', '/s/', '/account/', '/stickers', '/login', '/signup'].some(path => rawHref.startsWith(path));
-            if (isSystemLink || rawHref.startsWith('#') || rawHref.startsWith('javascript:')) return;
+            // 1. 웹 링크(http)가 아니거나, kone.gg 내부 사이트 링크(말머리, 프로필 등)는 모두 제외
+            if (!href.startsWith('http') || href.includes('kone.gg')) return;
 
-            if (href && href.startsWith('http') && !text.includes(href)) {
+            // 2. 외부 하이퍼링크인 경우에만 텍스트 옆에 (URL) 추가
+            if (!text.includes(href)) {
                 a.innerText = text ? `${text} (${href})` : href;
             }
         });
 
         return target.innerText.trim();
     }""")
-
 
     cf_block_keywords = [
         "보안 확인", "ray id:", "enable javascript and cookies",
