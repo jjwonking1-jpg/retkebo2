@@ -1,12 +1,5 @@
 [
   [
-    1797139521.7402685,
-    "https://kone.gg/s/retrogame/c0R6Zcu5_pKOH5MAhhvkib",
-    "I 폰 버전 먼저 출시함(나 스 위 치, 나 뷰 닉 스) [1]",
-    "I 폰 버전 먼저 출시함(나 스 위 치, 나 뷰 닉 스)     wanderer  12. 13. 12:53\n\n앱 이름 구ㄱ링 되니까 앞으로는 관련 글은 되도록 안올릴 예정입니다. 실명 다 털렸는데 사과 정책상 할 수 없고, 소식글은 맞는데 홍보글은 딱히 아님요. 유 료 안 사셔도 충분히 쓸만하게 만들었고, 두 기기 특성상 차이는 있지만 기본기는 같습니다. 안드쪽 소식은 도와주신 덕분에 비공 테스트가 5일째 진행중이고, 테스트 후 정식 출시 예정.테스트로 받으신 분들은 업데이트가 있으니 받아보시면 그간 피드백이 충분히 반영되어 있을겁니다. 최종적으로는 그 기능들이 모두 반영된 어둠의 버전을 한번만 들고 찾아올 계획.(안드 만 가능)아래는 사과 스토어 링크니까 필요하거나 궁금하신 분들 이용해주시기를….aHR0cHM6Ly9hcHBzLmFwcGxlLmNvbS9rci9hcHAvbmFzd2l0Y2gtbmFzLSVFRCU4QyU4QyVFQyU5RCVCQy0lRUQlODMlOTAlRUMlODMlODklRUElQjglQjAvaWQ2ODQ0ODcyMzY2CgpodHRwczovL2FwcHMuYXBwbGUuY29tL2tyL2FwcC9uYXZueC0lRUIlQTclOEMlRUQlOTklOTQtJUVDJUIxJTg1LSVFQyU5RCU4QyVFQyU5NSU4NS0lRUMlOTglODElRUMlODMlODEtJUVDJTg0JTlDJUVDJTlFJUFDL2lkNjg0NDg3MTg0NAo=\n\n────────────────────\n💬 댓글 13개\n\nskykone  12:59\ngigadubu027  54분 전           행님 저는 그냥 일단 매일 출석만 하고 있읍니다ㅠ 큰 도움 못드려서 죄송하구 사과 스토어 출시 축하드립니다ㅎㅎㅎㅎ\nwanderer  50분 전           도움 많이 되고있음ㅎㅎㅎ 감사합니다 ㅋㅋ\ngigadubu027  48분 전\n접기    smkkk  48분 전\nttt  41분 전           만화책 뷰어로 잘쓰고 있습니다 최고\njollyjelly  40분 전\n아케이드좋아  39분 전\nretroid  28분 전\njhyttr  27분 전           둘 다 프로구매하였습니다!! 응원합니다\ndemigate  24분 전           감사합니다!!\n띠뚜끼쓰  19분 전           가끔 생각나면 어플켜서 출첵하고있습니다\n크ㄹ캐ㅅ트에서 잘쓰고있는데 코덱이 많이 부족한지 재생안되는 영상들이 꽤있네요\nyoshinoh  6분 전",
-    3
-  ],
-  [
     1797140098.9754286,
     "https://kone.gg/s/retrogame/cXV7JJ27lALSv6j53VBkib",
     "머신싸움 모둠회 진행상황 [15]",
@@ -33,5 +26,12 @@
     "ㅁㅈㅊㅎ 업데이트 [3]",
     "ㅁㅈㅊㅎ 업데이트     777mod  12. 13. 13:51\n\n게임 파일 아니고 패치만저번에 올라왔던 게임 파일에 덮어씌우면 됨다른 사람이 다시 올려도 괜찮음업데이트 노트- 새로운 로더는 NSO 압축 해제 스트리밍을 위해 64 KiB 버퍼를 사용하며, 부트 힙(boot heap)으로 48 MiB를 할당합니다. 대규모 게임의 경우, 분기 범위(branch range)의 근접성을 고려하여 점프 스텁(jump stub)이 할당됩니다.- 이 타이틀에는 총 1,945개의 셰이더가 포함되어 있으나 지오메트리 셰이더는 없으므로, shaders.gsfold 파일을 설치할 필요가 없습니다.- Settings.nro 유틸리티가 v0.1.4.1 버전으로 업데이트되었으며, 128 px 텍스처 디테일 옵션이 추가되었습니다.- 새로운 그래픽 옵션으로 FXAA Console, FSR 1(EASU 전용), 5-Tap Catmull-Rom이 추가되었습니다.- 런타임에서 지오메트리 셰이더 폴딩(geometry shader folding) 및 조건부 렌더링(conditional rendering)을 지원하며, 입력부터 화면 표시까지의 지연 시간(latency)이 단축되었습니다.- RomFS 패키징 과정에서 연속적인 소규모 블록 읽기를 위해 순차적 사전 읽기(sequential pre-reading) 방식이 적용되었습니다. 런타임은 물리 메모리에 이미 존재하는 페이지에 대해, 할당된 예산 범위 내에서 0x24 크기의 소규모 GPU 메모리 풀을 미리 매핑(pre-map)합니다.- 오디오 풀 옵션은 250/192/160/128(단위: MiB)로 설정되어 있습니다. 기본값은 250 MiB이며, 메모리 부담을 줄이기 위해 단계적으로 값을 낮출 수 있습니다.- 기존 HOME 메뉴 아이콘, 16개 언어 지원, 그리고 (이전의 SSAO 수정 사항을 포함한) 876개의 셰이더 패치가 그대로 유지됩니다.설치 방법1. 게임을 완전히 종료합니다. ZIP 압축 파일 내의 switch 폴더를 SD 카드 루트 디렉토리에 병합(덮어쓰기)합니다. 기존의 shaders.pack, 게임 데이터, settings.ini 및 세이브 파일은 그대로 유지됩니다.2. DBI에서 \"Browse SD Card\"로 이동한 후, /switch/ounce2nx/install/Fire Emblem Fortunes Weave.nsp 파일을 찾아 \"SD Card\"를 선택하여 덮어쓰기 설치를 진행합니다. 또는, DBI MTP를 통해 NSP 파일을 설치할 수도 있습니다. 3. 이미 해당 버전이 설치되어 있어 DBI가 설치 과정을 건너뛴 경우, 게임을 실행하기 전에 DBI 내에서 설치 상태를 확인하십시오.4. 홈브류 메뉴에서 /switch/ounce2nx/Ounce2NX.nro를 실행하여 텍스처, 그래픽 및 오디오 풀(audio pool) 설정을 조정하십시오.aHR0cHM6Ly94LXNoYXJlLm5ldC9zL3ZyU0haWkp3\n\n────────────────────\n💬 댓글 3개\n\n아케이드좋아  21분 전\nBB  19분 전           오 이제 메모리 충돌 없을려나\nsmkkk  17분 전",
     1
+  ],
+  [
+    1797141294.5322723,
+    "https://kone.gg/s/retrogame/c0R6Zcu5_pKOH5MAhhvkib",
+    "I 폰 버전 먼저 출시함(나 스 위 치, 나 뷰 닉 스) [1]",
+    "I 폰 버전 먼저 출시함(나 스 위 치, 나 뷰 닉 스)     wanderer  12. 13. 12:53\n\n앱 이름 구ㄱ링 되니까 앞으로는 관련 글은 되도록 안올릴 예정입니다. 실명 다 털렸는데 사과 정책상 할 수 없고, 소식글은 맞는데 홍보글은 딱히 아님요. 유 료 안 사셔도 충분히 쓸만하게 만들었고, 두 기기 특성상 차이는 있지만 기본기는 같습니다. 안드쪽 소식은 도와주신 덕분에 비공 테스트가 5일째 진행중이고, 테스트 후 정식 출시 예정.테스트로 받으신 분들은 업데이트가 있으니 받아보시면 그간 피드백이 충분히 반영되어 있을겁니다. 최종적으로는 그 기능들이 모두 반영된 어둠의 버전을 한번만 들고 찾아올 계획.(안드 만 가능)아래는 사과 스토어 링크니까 필요하거나 궁금하신 분들 이용해주시기를….aHR0cHM6Ly9hcHBzLmFwcGxlLmNvbS9rci9hcHAvbmFzd2l0Y2gtbmFzLSVFRCU4QyU4QyVFQyU5RCVCQy0lRUQlODMlOTAlRUMlODMlODklRUElQjglQjAvaWQ2ODQ0ODcyMzY2CgpodHRwczovL2FwcHMuYXBwbGUuY29tL2tyL2FwcC9uYXZueC0lRUIlQTclOEMlRUQlOTklOTQtJUVDJUIxJTg1LSVFQyU5RCU4QyVFQyU5NSU4NS0lRUMlOTglODElRUMlODMlODEtJUVDJTg0JTlDJUVDJTlFJUFDL2lkNjg0NDg3MTg0NAo=\n\n────────────────────\n💬 댓글 13개\n\nskykone  12:59\ngigadubu027  13:07           행님 저는 그냥 일단 매일 출석만 하고 있읍니다ㅠ 큰 도움 못드려서 죄송하구 사과 스토어 출시 축하드립니다ㅎㅎㅎㅎ\nwanderer  13:10           도움 많이 되고있음ㅎㅎㅎ 감사합니다 ㅋㅋ\ngigadubu027  13:13\n접기    smkkk  13:12\nttt  13:19           만화책 뷰어로 잘쓰고 있습니다 최고\njollyjelly  13:20\n아케이드좋아  13:21\nretroid  58분 전\njhyttr  57분 전           둘 다 프로구매하였습니다!! 응원합니다\ndemigate  53분 전           감사합니다!!\n띠뚜끼쓰  48분 전           가끔 생각나면 어플켜서 출첵하고있습니다\n크ㄹ캐ㅅ트에서 잘쓰고있는데 코덱이 많이 부족한지 재생안되는 영상들이 꽤있네요\nyoshinoh  36분 전",
+    4
   ]
 ]
