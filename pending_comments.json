@@ -1,19 +1,5 @@
 [
   [
-    1797140691.1522813,
-    "https://kone.gg/s/retrogame/cIi1Q22lhHGtnZnxEwBAib",
-    "2026청룡상 무대",
-    "2026청룡상 무대     TmKg  12. 13. 13:08\n\n1  IGh0dHBzOi8vMTAyNHRlcmFib3guY29tL3MvMVJJdlpGYThuN3psQXB6UTd0VWNCMWcgCiDslZTtmLg6IGRhbzU=\n\n────────────────────\n💬 댓글 12개\n\nsmkkk  13:16\nTmKg  13:16           중계 한글 자막 및 한글패치 완!!! 달료!!!\n아케이드좋아  57분 전\nTmKg  52분 전\ngigadubu027  52분 전           와 진짜 너무 좋다ㅠ 감사합니다...압도적으로 감사...!\nTmKg  51분 전           레궬에 내 글 보면 한글자막 띄워진 플레이 장면 있슴당 화긴 ㄱㄱ\ngigadubu027  42분 전\n접기    demigate  50분 전           와!!! 드디어 완성 하셨군요 감사합니다\nTmKg  43분 전           선수 얼굴 찐빠가 계속 나서 수정하느라 좀 걸렸습니다 ㅜㅜ\ncinelove2me  48분 전           장르가 pc인가요? 플5인가요? 숯인가요?\nTmKg  42분 전           스윗용입니다\n피시나 플5용은 아마 돌리기 엄청 힘들거에여\nyoshinoh  25분 전",
-    3
-  ],
-  [
-    1797140695.6523848,
-    "https://kone.gg/s/retrogame/aZYMIgyDyWPqH1Q7kgBAib",
-    "ㅁㅈㅊㅎ 업데이트 [3]",
-    "ㅁㅈㅊㅎ 업데이트     777mod  12. 13. 13:51\n\n게임 파일 아니고 패치만저번에 올라왔던 게임 파일에 덮어씌우면 됨다른 사람이 다시 올려도 괜찮음업데이트 노트- 새로운 로더는 NSO 압축 해제 스트리밍을 위해 64 KiB 버퍼를 사용하며, 부트 힙(boot heap)으로 48 MiB를 할당합니다. 대규모 게임의 경우, 분기 범위(branch range)의 근접성을 고려하여 점프 스텁(jump stub)이 할당됩니다.- 이 타이틀에는 총 1,945개의 셰이더가 포함되어 있으나 지오메트리 셰이더는 없으므로, shaders.gsfold 파일을 설치할 필요가 없습니다.- Settings.nro 유틸리티가 v0.1.4.1 버전으로 업데이트되었으며, 128 px 텍스처 디테일 옵션이 추가되었습니다.- 새로운 그래픽 옵션으로 FXAA Console, FSR 1(EASU 전용), 5-Tap Catmull-Rom이 추가되었습니다.- 런타임에서 지오메트리 셰이더 폴딩(geometry shader folding) 및 조건부 렌더링(conditional rendering)을 지원하며, 입력부터 화면 표시까지의 지연 시간(latency)이 단축되었습니다.- RomFS 패키징 과정에서 연속적인 소규모 블록 읽기를 위해 순차적 사전 읽기(sequential pre-reading) 방식이 적용되었습니다. 런타임은 물리 메모리에 이미 존재하는 페이지에 대해, 할당된 예산 범위 내에서 0x24 크기의 소규모 GPU 메모리 풀을 미리 매핑(pre-map)합니다.- 오디오 풀 옵션은 250/192/160/128(단위: MiB)로 설정되어 있습니다. 기본값은 250 MiB이며, 메모리 부담을 줄이기 위해 단계적으로 값을 낮출 수 있습니다.- 기존 HOME 메뉴 아이콘, 16개 언어 지원, 그리고 (이전의 SSAO 수정 사항을 포함한) 876개의 셰이더 패치가 그대로 유지됩니다.설치 방법1. 게임을 완전히 종료합니다. ZIP 압축 파일 내의 switch 폴더를 SD 카드 루트 디렉토리에 병합(덮어쓰기)합니다. 기존의 shaders.pack, 게임 데이터, settings.ini 및 세이브 파일은 그대로 유지됩니다.2. DBI에서 \"Browse SD Card\"로 이동한 후, /switch/ounce2nx/install/Fire Emblem Fortunes Weave.nsp 파일을 찾아 \"SD Card\"를 선택하여 덮어쓰기 설치를 진행합니다. 또는, DBI MTP를 통해 NSP 파일을 설치할 수도 있습니다. 3. 이미 해당 버전이 설치되어 있어 DBI가 설치 과정을 건너뛴 경우, 게임을 실행하기 전에 DBI 내에서 설치 상태를 확인하십시오.4. 홈브류 메뉴에서 /switch/ounce2nx/Ounce2NX.nro를 실행하여 텍스처, 그래픽 및 오디오 풀(audio pool) 설정을 조정하십시오.aHR0cHM6Ly94LXNoYXJlLm5ldC9zL3ZyU0haWkp3\n\n────────────────────\n💬 댓글 3개\n\n아케이드좋아  21분 전\nBB  19분 전           오 이제 메모리 충돌 없을려나\nsmkkk  17분 전",
-    1
-  ],
-  [
     1797141294.5322723,
     "https://kone.gg/s/retrogame/c0R6Zcu5_pKOH5MAhhvkib",
     "I 폰 버전 먼저 출시함(나 스 위 치, 나 뷰 닉 스) [1]",
@@ -26,5 +12,19 @@
     "현자님 ㅌㅂㅇㅋ 막힌거같음 ㅋㅋ [2]",
     "현자님 ㅌㅂㅇㅋ 막힌거같음 ㅋㅋ     BB  12. 13. 12:05\n\n부탁드림요\n\n────────────────────\n💬 댓글 5개\n\nliliilllliill  12:07           지금 텔레 확인해보니 서버 자체가 지금 막힌듯함 뚫리는데로 아마 다시 접속 가능할듯\nBB  12:09\nBB  12:15           새벽부터 복구가 영 느리긴한듯 ㄷㄷ\nBB  30분 전           복구되써오\ngigadubu027  13:10           이게 진짜 완전 ㅎㅇ드라 그 자체임 없애면 생기고 없애면 또 생기고ㅋㅋㅋ완전 폐쇄가 절대 안 될 거 같으니까 담당 부처에서 그냥 싹이 자랄 때마다 자르는 걸로 방향을 튼 듯 해오...",
     6
+  ],
+  [
+    1797142490.430711,
+    "https://kone.gg/s/retrogame/cIi1Q22lhHGtnZnxEwBAib",
+    "2026청룡상 무대",
+    "2026청룡상 무대     TmKg  12. 13. 13:08\n\n1  IGh0dHBzOi8vMTAyNHRlcmFib3guY29tL3MvMVJJdlpGYThuN3psQXB6UTd0VWNCMWcgCiDslZTtmLg6IGRhbzU=\n\n────────────────────\n💬 댓글 15개\n\nsmkkk  13:16\nTmKg  13:16           중계 한글 자막 및 한글패치 완!!! 달료!!!\n아케이드좋아  13:22\nTmKg  13:28\ngigadubu027  13:28           와 진짜 너무 좋다ㅠ 감사합니다...압도적으로 감사...!\nTmKg  13:29           레궬에 내 글 보면 한글자막 띄워진 플레이 장면 있슴당 화긴 ㄱㄱ\ngigadubu027  13:38\n접기    demigate  13:30           와!!! 드디어 완성 하셨군요 감사합니다\nTmKg  13:37           선수 얼굴 찐빠가 계속 나서 수정하느라 좀 걸렸습니다 ㅜㅜ\n확씨  21분 전           데미횽이 한거랑 다른거야?\ndemigate  19분 전           @goodboy5959 저는 그냥 ps버전 긴빠이고 타마쌤은 새로 자막이랑 해서 입히신듯\n접기    cinelove2me  13:31           장르가 pc인가요? 플5인가요? 숯인가요?\nTmKg  13:37           스윗용입니다\n피시나 플5용은 아마 돌리기 엄청 힘들거에여\nyoshinoh  55분 전\nskykone  12분 전",
+    4
+  ],
+  [
+    1797142492.6946304,
+    "https://kone.gg/s/retrogame/aZYMIgyDyWPqH1Q7kgBAib",
+    "ㅁㅈㅊㅎ 업데이트 [3]",
+    "ㅁㅈㅊㅎ 업데이트     777mod  12. 13. 13:51\n\n게임 파일 아니고 패치만저번에 올라왔던 게임 파일에 덮어씌우면 됨다른 사람이 다시 올려도 괜찮음업데이트 노트- 새로운 로더는 NSO 압축 해제 스트리밍을 위해 64 KiB 버퍼를 사용하며, 부트 힙(boot heap)으로 48 MiB를 할당합니다. 대규모 게임의 경우, 분기 범위(branch range)의 근접성을 고려하여 점프 스텁(jump stub)이 할당됩니다.- 이 타이틀에는 총 1,945개의 셰이더가 포함되어 있으나 지오메트리 셰이더는 없으므로, shaders.gsfold 파일을 설치할 필요가 없습니다.- Settings.nro 유틸리티가 v0.1.4.1 버전으로 업데이트되었으며, 128 px 텍스처 디테일 옵션이 추가되었습니다.- 새로운 그래픽 옵션으로 FXAA Console, FSR 1(EASU 전용), 5-Tap Catmull-Rom이 추가되었습니다.- 런타임에서 지오메트리 셰이더 폴딩(geometry shader folding) 및 조건부 렌더링(conditional rendering)을 지원하며, 입력부터 화면 표시까지의 지연 시간(latency)이 단축되었습니다.- RomFS 패키징 과정에서 연속적인 소규모 블록 읽기를 위해 순차적 사전 읽기(sequential pre-reading) 방식이 적용되었습니다. 런타임은 물리 메모리에 이미 존재하는 페이지에 대해, 할당된 예산 범위 내에서 0x24 크기의 소규모 GPU 메모리 풀을 미리 매핑(pre-map)합니다.- 오디오 풀 옵션은 250/192/160/128(단위: MiB)로 설정되어 있습니다. 기본값은 250 MiB이며, 메모리 부담을 줄이기 위해 단계적으로 값을 낮출 수 있습니다.- 기존 HOME 메뉴 아이콘, 16개 언어 지원, 그리고 (이전의 SSAO 수정 사항을 포함한) 876개의 셰이더 패치가 그대로 유지됩니다.설치 방법1. 게임을 완전히 종료합니다. ZIP 압축 파일 내의 switch 폴더를 SD 카드 루트 디렉토리에 병합(덮어쓰기)합니다. 기존의 shaders.pack, 게임 데이터, settings.ini 및 세이브 파일은 그대로 유지됩니다.2. DBI에서 \"Browse SD Card\"로 이동한 후, /switch/ounce2nx/install/Fire Emblem Fortunes Weave.nsp 파일을 찾아 \"SD Card\"를 선택하여 덮어쓰기 설치를 진행합니다. 또는, DBI MTP를 통해 NSP 파일을 설치할 수도 있습니다. 3. 이미 해당 버전이 설치되어 있어 DBI가 설치 과정을 건너뛴 경우, 게임을 실행하기 전에 DBI 내에서 설치 상태를 확인하십시오.4. 홈브류 메뉴에서 /switch/ounce2nx/Ounce2NX.nro를 실행하여 텍스처, 그래픽 및 오디오 풀(audio pool) 설정을 조정하십시오.aHR0cHM6Ly94LXNoYXJlLm5ldC9zL3ZyU0haWkp3\n\n────────────────────\n💬 댓글 4개\n\n아케이드좋아  51분 전\nBB  49분 전           오 이제 메모리 충돌 없을려나\nsmkkk  47분 전\nskykone  11분 전",
+    2
   ]
 ]
