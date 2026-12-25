@@ -1,9 +1,9 @@
 [
   [
-    1798224908.1542418,
+    1798226712.6887746,
     "https://kone.gg/s/retrogame/aDaMb24pnrVH5_UDihRQib",
     "ㅍㄽㄴ 3 세이브.... [1]",
     "ㅍㄽㄴ 3 세이브....     demigate  12. 26. 01:28\n\n1  이거 어떻하죠;;;;;;;;;;원본 앱/세이브가 아직 기기에 남아 있는 경우:PowerShell > 대신 cmd /c로 바이너리 그대로 다시 추출하시면 방금 만든 Persona3Reload-KO-fixed.apk의 세이브 가져오기 메뉴에서 바로 100% 복원됩니다:   batcmd /c \"C:\\bt\\adb\\adb.exe exec-out run-as kr.p3r.android (http://kr.p3r.android/) tar -cf - files/user/savedata/1/CUSA36157 > D:\\이동필요\\p3r_savedata_ok.tar\"혹시 원래 세이브가 남아 있는 기기가 지금 연결돼 있다면 말씀해 주세요. 제가 직접 바이너리 모드로 무손실 추출·검증해서 넣어드리겠습니다.원본 앱을 이미 삭제하신 경우:    아쉽게도 p3r_savedata.tar에서는 PLV 12 세이브 복구가 불가능합니다. 대신 PC판 세이브(.sav)나 앞서 백업된 savedata_backup.tar는 수정된 APK의 세이브 가져오기에서 바로 임포트하실 수 있습니다.\n\n────────────────────\n💬 댓글 4개\n\njollyjelly  01:31           어떡\nlililiiill  01:32           아 ;, 알아봐주셔서 감사합니다 일단.지우고 나중에하져뭐 ㅎㅎ\nlililiiill  01:46  (01:50 수정됨)         아근데.그전에.실행해봣는데.실행파일.준비중에서 안넘어가긴 합니다\ndemigate  01:52  (01:52 수정됨)         아.. 예전에 하고 소스를 다 지워서 이거론 게임 못고치겠네요 바꿀수록 찐빠나고.. 폴라 깃허브에 스위치2 용 ㅍㄹㅅㄴ3는 정식 지원이니까 그걸로 하시는게 좋을듯.. 죄송합니다 ㅠ",
-    5
+    6
   ]
 ]
