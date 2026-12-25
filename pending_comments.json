@@ -1,19 +1,5 @@
 [
   [
-    1798221336.9209042,
-    "https://kone.gg/s/retrogame/aDaMb24pnrVH5_UDihRQib",
-    "ㅍㄽㄴ 3 세이브.... [1]",
-    "ㅍㄽㄴ 3 세이브....     demigate  12. 26. 01:28\n\n1  이거 어떻하죠;;;;;;;;;;원본 앱/세이브가 아직 기기에 남아 있는 경우:PowerShell > 대신 cmd /c로 바이너리 그대로 다시 추출하시면 방금 만든 Persona3Reload-KO-fixed.apk의 세이브 가져오기 메뉴에서 바로 100% 복원됩니다:   batcmd /c \"C:\\bt\\adb\\adb.exe exec-out run-as kr.p3r.android (http://kr.p3r.android/) tar -cf - files/user/savedata/1/CUSA36157 > D:\\이동필요\\p3r_savedata_ok.tar\"혹시 원래 세이브가 남아 있는 기기가 지금 연결돼 있다면 말씀해 주세요. 제가 직접 바이너리 모드로 무손실 추출·검증해서 넣어드리겠습니다.원본 앱을 이미 삭제하신 경우:    아쉽게도 p3r_savedata.tar에서는 PLV 12 세이브 복구가 불가능합니다. 대신 PC판 세이브(.sav)나 앞서 백업된 savedata_backup.tar는 수정된 APK의 세이브 가져오기에서 바로 임포트하실 수 있습니다.\n\n────────────────────\n💬 댓글 4개\n\njollyjelly  01:31           어떡\nlililiiill  59분 전           아 ;, 알아봐주셔서 감사합니다 일단.지우고 나중에하져뭐 ㅎㅎ\nlililiiill  45분 전  (41분 전 수정됨)         아근데.그전에.실행해봣는데.실행파일.준비중에서 안넘어가긴 합니다\ndemigate  39분 전  (39분 전 수정됨)         아.. 예전에 하고 소스를 다 지워서 이거론 게임 못고치겠네요 바꿀수록 찐빠나고.. 폴라 깃허브에 스위치2 용 ㅍㄹㅅㄴ3는 정식 지원이니까 그걸로 하시는게 좋을듯.. 죄송합니다 ㅠ",
-    3
-  ],
-  [
-    1798221339.098336,
-    "https://kone.gg/s/retrogame/b7MkguMpXPVfbWKEQzRAib",
-    "느드스 마지막 창문 (ㄽㅌ ㅇㄷㅇ) 한글패치",
-    "느드스  마지막 창문 (ㄽㅌ ㅇㄷㅇ) 한글패치     kline  12. 25. 23:29\n\naHR0cHM6Ly8xMDI0dGVyYWJveC5jb20vcy8xX05pWkZhTmxDS0J6VTMzUE81ekZkQSDri6TsmrTroZzrk5wg67mE67KIOmRhbzU=공룡알 48기가 버전에서 받아서 플레이했는데 찐빠나는 게 있어서제가 새로 만들어왔슴다자고 일어나면 펑30일 링크\n\n────────────────────\n💬 댓글 5개\n\nskykone  12. 25.\nIIIIllllIlI  12. 25.           옛날에 나온 패치인가요???\nkline  00:03           25년도 패치파일 썼습니다~\ngigadubu027  00:10           오오 이 겜 아주 예전에 네캎에서 패치 업뎃이 빈번해서 파이널 뜰 때까지 존버하고 있었는데ㅎㅎㅎㅎ감사합니다\n࣪  00:21",
-    6
-  ],
-  [
     1798221940.906695,
     "https://kone.gg/s/retrogame/bjfXGfmiSdOcX513_9RAib",
     "(apk) 필라스 ㅇㅂ ㅇㅌㄴㅌ2",
@@ -26,5 +12,12 @@
     "펠3 설치 실패 메시지 [7]",
     "펠3 설치 실패 메시지     lililiiill  12. 26. 00:30\n\n1  데이터파일 이리저리 옮겨보면서 선택도해보고 다운로드폴더에넣어서 자동검색되게 옮겨도보고 ..이리저리해봐도 안되네요 기존 apk 설치 후 업뎃은 안되서 이미지웠고 그리고 세이브 아까 파이썬으로 뺴온게 tar 인데 가져오기 누르면 zip sav 아니면 못가져온다고 하네용이세이브 날라가면 … 아까 노가다했었는데 겜ㅈㅈ 칠듯 ..ㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜㅜ\n\n────────────────────\n💬 댓글 10개\n\nkline  00:32           tar이면 그냥 zip으로 바꾸면 되는 거 아닐까요?\nlililiiill  00:35           맞음 ?\nlililiiill  00:37           안되는데 ;;\ndemigate  00:32           원래 세이브가 이식이 안된다는거죠?? 게임 설치는 되구요?\nlililiiill  00:35           설치안되용\ndemigate  00:37  (00:38 수정됨)         다시 빌드중이고 10분내에 다시 될듯 tar 세이브도 이식되게 한번 해볼꼐요\nlililiiill  00:44           @demigate 넵넵 감사합니다 ㅜ\nlililiiill  00:38           세이브도 아까 파이썬 명령어로 뺀 tar 파일 zip 으로바꿔 넣어보니 zip 안에 변환가능한 p3r/pc/ps4 세이브파일이 없습니다 뜨네요\ndemigate  00:48           다시 했습니다 apk만 다시 받아서 해보세요\nlililiiill  00:54           아 넵 설치해서 실행은 잘되는데 세이브 불러오기가 파일이 텍스트(utf-16)로 꺠졌습니다 . 파워쉘 '>'대신 cmd 또는 바이너리 방식으로\n\n────────────────────\n💬 한 ? 걸 사용해달라는데요 ..\naHR0cHM6Ly9nb2ZpbGUuaW8vZC9IRDhEZnE1WA==\n이게 아까 파워쉘 명령어 주신걸로 추출한 세이브인데 한번봐주실수있나여",
     5
+  ],
+  [
+    1798223114.5366707,
+    "https://kone.gg/s/retrogame/aDaMb24pnrVH5_UDihRQib",
+    "ㅍㄽㄴ 3 세이브.... [1]",
+    "ㅍㄽㄴ 3 세이브....     demigate  12. 26. 01:28\n\n1  이거 어떻하죠;;;;;;;;;;원본 앱/세이브가 아직 기기에 남아 있는 경우:PowerShell > 대신 cmd /c로 바이너리 그대로 다시 추출하시면 방금 만든 Persona3Reload-KO-fixed.apk의 세이브 가져오기 메뉴에서 바로 100% 복원됩니다:   batcmd /c \"C:\\bt\\adb\\adb.exe exec-out run-as kr.p3r.android (http://kr.p3r.android/) tar -cf - files/user/savedata/1/CUSA36157 > D:\\이동필요\\p3r_savedata_ok.tar\"혹시 원래 세이브가 남아 있는 기기가 지금 연결돼 있다면 말씀해 주세요. 제가 직접 바이너리 모드로 무손실 추출·검증해서 넣어드리겠습니다.원본 앱을 이미 삭제하신 경우:    아쉽게도 p3r_savedata.tar에서는 PLV 12 세이브 복구가 불가능합니다. 대신 PC판 세이브(.sav)나 앞서 백업된 savedata_backup.tar는 수정된 APK의 세이브 가져오기에서 바로 임포트하실 수 있습니다.\n\n────────────────────\n💬 댓글 4개\n\njollyjelly  01:31           어떡\nlililiiill  01:32           아 ;, 알아봐주셔서 감사합니다 일단.지우고 나중에하져뭐 ㅎㅎ\nlililiiill  01:46  (01:50 수정됨)         아근데.그전에.실행해봣는데.실행파일.준비중에서 안넘어가긴 합니다\ndemigate  01:52  (01:52 수정됨)         아.. 예전에 하고 소스를 다 지워서 이거론 게임 못고치겠네요 바꿀수록 찐빠나고.. 폴라 깃허브에 스위치2 용 ㅍㄹㅅㄴ3는 정식 지원이니까 그걸로 하시는게 좋을듯.. 죄송합니다 ㅠ",
+    4
   ]
 ]
